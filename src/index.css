@@ -144,3 +144,80 @@ h1, h2, h3, h4, .heading {
   border-radius: 2px;
   margin-bottom: 0.5rem;
 }
+
+/* ─── PRINT / PDF ─────────────────────────────────────────────────── */
+@media print {
+  /* Preserve all colors */
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* A4 page */
+  @page {
+    size: A4 portrait;
+    margin: 16mm 18mm 20mm;
+  }
+  @page :first { margin-top: 0; margin-left: 0; margin-right: 0; }
+
+  /* Hide web chrome */
+  aside,
+  nav,
+  header.no-print,
+  .no-print,
+  button.no-print,
+  footer { display: none !important; }
+
+  /* Reset layout — no sidebar offset */
+  body { overflow: visible !important; background: white !important; }
+  #root > div { margin-left: 0 !important; padding-top: 0 !important; transition: none !important; }
+
+  /* Kill animations */
+  .fade-up {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* Sections: each starts a new page except the cover */
+  section { break-before: page; min-height: auto !important; }
+  section#cover { break-before: avoid; }
+
+  /* Cover: force full page height */
+  section#cover { min-height: 100vh !important; }
+
+  /* Avoid breaks inside key blocks */
+  .action-card,
+  .swot-cell,
+  .kpi-chip,
+  h2, h3, h4 { break-inside: avoid; orphans: 3; widows: 3; }
+
+  /* Section padding tighter for print */
+  section > div[style] { padding: 2rem 2.5rem !important; }
+
+  /* Remove box shadows */
+  * { box-shadow: none !important; }
+
+  /* Print-only running footer on every page */
+  section::after {
+    content: none;
+  }
+
+  /* Page number in footer via CSS counter */
+  @page {
+    @bottom-right {
+      content: counter(page) " / " counter(pages);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 8pt;
+      color: #5BC8D4;
+    }
+    @bottom-left {
+      content: "HIMYT · Rapport de Mission · Rémi Van Heghe";
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 7pt;
+      color: #aaa;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+  }
+}
