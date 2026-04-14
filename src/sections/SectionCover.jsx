@@ -5,8 +5,8 @@ export default function SectionCover({ onNavigate }) {
       {/* Top red block */}
       <div style={{
         background:'var(--coral)', padding:'5rem 4rem 3.5rem',
-        flex:1, display:'flex', flexDirection:'column', justifyContent:'center',
-        position:'relative', overflow:'hidden',
+        flex:1, display:'flex', flexDirection:'row', alignItems:'center', justifyContent:'space-between',
+        position:'relative', overflow:'hidden', gap:'3rem',
       }}>
         {/* Decorative circles */}
         <div style={{ position:'absolute', right:-80, top:-80, width:400, height:400, borderRadius:'50%', background:'rgba(255,255,255,0.06)', pointerEvents:'none' }} />
@@ -26,22 +26,32 @@ export default function SectionCover({ onNavigate }) {
           </svg>
         </div>
 
-        {/* Badge */}
-        <div style={{ display:'inline-block', background:'rgba(255,255,255,0.15)', color:'white', fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:'0.7rem', letterSpacing:'0.15em', textTransform:'uppercase', padding:'4px 14px', borderRadius:2, marginBottom:'1.5rem', width:'fit-content' }}>
-          Rocket School, Bachelor Growth Marketing
+        {/* Left : text */}
+        <div style={{ display:'flex', flexDirection:'column', justifyContent:'center', flex:1 }}>
+          {/* Badge */}
+          <div style={{ display:'inline-block', background:'rgba(255,255,255,0.15)', color:'white', fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:'0.7rem', letterSpacing:'0.15em', textTransform:'uppercase', padding:'4px 14px', borderRadius:2, marginBottom:'1.5rem', width:'fit-content' }}>
+            Rocket School, Bachelor Growth Marketing
+          </div>
+
+          <h1 style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'clamp(2.5rem, 5vw, 4.5rem)', fontWeight:900, color:'white', lineHeight:1.0, textTransform:'uppercase', marginBottom:'1.5rem', maxWidth:700 }}>
+            RAPPORT<br />DE MISSION
+          </h1>
+
+          <div style={{ width:60, height:4, background:'var(--sky)', marginBottom:'1.5rem', borderRadius:2 }} />
+
+          <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'clamp(1rem, 2vw, 1.3rem)', color:'rgba(255,255,255,0.9)', maxWidth:620, lineHeight:1.55, fontWeight:400 }}>
+            "Dans un contexte où un client unique représente plus de 50% du chiffre d'affaires,
+            comment la mise en place d'une stratégie d'acquisition B2B multicanale peut-elle
+            permettre à HIMYT de rééquilibrer son portefeuille clients et de ramener la part
+            de Décathlon à 25% du CA d'ici juillet 2027 ?"
+          </div>
         </div>
 
-        <h1 style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'clamp(2.5rem, 5vw, 4.5rem)', fontWeight:900, color:'white', lineHeight:1.0, textTransform:'uppercase', marginBottom:'1.5rem', maxWidth:700 }}>
-          RAPPORT<br />DE MISSION
-        </h1>
-
-        <div style={{ width:60, height:4, background:'var(--sky)', marginBottom:'1.5rem', borderRadius:2 }} />
-
-        <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'clamp(1rem, 2vw, 1.3rem)', color:'rgba(255,255,255,0.9)', maxWidth:680, lineHeight:1.55, fontWeight:400 }}>
-          "Dans un contexte où un client unique représente plus de 50% du chiffre d'affaires,
-          comment la mise en place d'une stratégie d'acquisition B2B multicanale peut-elle
-          permettre à HIMYT de rééquilibrer son portefeuille clients et de ramener la part
-          de Décathlon à 25% du CA d'ici juillet 2027 ?"
+        {/* Right : logos */}
+        <div style={{ display:'flex', flexDirection:'column', alignItems:'center', gap:24, flexShrink:0, zIndex:1 }}>
+          <img src="/logo-himyt.png" alt="HIMYT" style={{ height:64, width:'auto', display:'block' }} />
+          <div style={{ width:80, height:1, background:'rgba(255,255,255,0.3)' }} />
+          <img src="/logo-rocketschool.svg" alt="Rocket School" style={{ height:64, width:'auto', display:'block' }} />
         </div>
       </div>
 
@@ -52,22 +62,12 @@ export default function SectionCover({ onNavigate }) {
         display:'flex', justifyContent:'space-between', alignItems:'center',
         flexWrap:'wrap', gap:'1.5rem',
       }}>
-        {/* Groupe gauche : texte + logos */}
-        <div style={{ display:'flex', alignItems:'center', gap:32 }}>
-          <div>
-            <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'1.5rem', fontWeight:900, color:'var(--coral)', textTransform:'uppercase' }}>
-              Rémi Van Heghe
-            </div>
-            <div style={{ fontSize:'0.85rem', color:'#888', marginTop:2 }}>
-              Alternant Growth Marketing, HIMYT, Wasquehal, Juillet 2025 / Juin 2026
-            </div>
+        <div>
+          <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'1.5rem', fontWeight:900, color:'var(--coral)', textTransform:'uppercase' }}>
+            Rémi Van Heghe
           </div>
-
-          {/* Logos */}
-          <div style={{ display:'flex', alignItems:'center', gap:24 }}>
-            <img src="/logo-himyt.png" alt="HIMYT" style={{ height:48, width:'auto', display:'block' }} />
-            <div style={{ width:1, height:48, background:'#e0e0e0' }} />
-            <img src="/logo-rocketschool.svg" alt="Rocket School" style={{ height:48, width:'auto', display:'block' }} />
+          <div style={{ fontSize:'0.85rem', color:'#888', marginTop:2 }}>
+            Alternant Growth Marketing, HIMYT, Wasquehal, Juillet 2025 / Juin 2026
           </div>
         </div>
 
