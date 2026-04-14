@@ -52,20 +52,23 @@ export default function SectionCover({ onNavigate }) {
         display:'flex', justifyContent:'space-between', alignItems:'center',
         flexWrap:'wrap', gap:'1.5rem',
       }}>
-        <div>
-          <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'1.5rem', fontWeight:900, color:'var(--coral)', textTransform:'uppercase' }}>
-            Rémi Van Heghe
+        {/* Groupe gauche : texte + logos */}
+        <div style={{ display:'flex', alignItems:'center', gap:32 }}>
+          <div>
+            <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:'1.5rem', fontWeight:900, color:'var(--coral)', textTransform:'uppercase' }}>
+              Rémi Van Heghe
+            </div>
+            <div style={{ fontSize:'0.85rem', color:'#888', marginTop:2 }}>
+              Alternant Growth Marketing, HIMYT, Wasquehal, Juillet 2025 / Juin 2026
+            </div>
           </div>
-          <div style={{ fontSize:'0.85rem', color:'#888', marginTop:2 }}>
-            Alternant Growth Marketing, HIMYT, Wasquehal, Juillet 2025 / Juin 2026
-          </div>
-        </div>
 
-        {/* Logos */}
-        <div style={{ display:'flex', alignItems:'center', gap:24 }}>
-          <img src="/logo-himyt.png" alt="HIMYT" style={{ height:48, width:'auto', display:'block' }} />
-          <div style={{ width:1, height:48, background:'#e0e0e0' }} />
-          <img src="/logo-rocketschool.svg" alt="Rocket School" style={{ height:48, width:'auto', display:'block' }} />
+          {/* Logos */}
+          <div style={{ display:'flex', alignItems:'center', gap:24 }}>
+            <img src="/logo-himyt.png" alt="HIMYT" style={{ height:48, width:'auto', display:'block' }} />
+            <div style={{ width:1, height:48, background:'#e0e0e0' }} />
+            <img src="/logo-rocketschool.svg" alt="Rocket School" style={{ height:48, width:'auto', display:'block' }} />
+          </div>
         </div>
 
         <button
