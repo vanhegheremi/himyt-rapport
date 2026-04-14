@@ -4,7 +4,7 @@ export default function Section4() {
   return (
     <SectionWrapper
       id="section-4"
-      badge="Partie I,Section 4"
+      badge="Partie I, Section 4"
       title="La problématique"
       subtitle="Question centrale de la mission"
     >
@@ -76,10 +76,10 @@ export default function Section4() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 8 }}>
           {[
             { letter: 'S', label: 'Spécifique', text: 'Réduction de la dépendance à Décathlon via acquisition B2B multicanale' },
-            { letter: 'M', label: 'Mesurable', text: 'Part de Décathlon < 25% du CA,indicateur quantifié et suivi' },
+            { letter: 'M', label: 'Mesurable', text: 'Part de Décathlon < 25% du CA, indicateur quantifié et suivi' },
             { letter: 'A', label: 'Atteignable', text: 'Ressources IA + automatisation disponibles, outils maîtrisés par Rémi' },
             { letter: 'R', label: 'Réaliste', text: 'Marché favorable, demande IA structurelle, cycle de vente B2B maîtrisé' },
-            { letter: 'T', label: 'Temporel', text: 'Horizon juillet 2027,24 mois, cohérent avec cycles de vente B2B' },
+            { letter: 'T', label: 'Temporel', text: 'Horizon juillet 2027, 24 mois, cohérent avec cycles de vente B2B' },
           ].map(({ letter, label, text }) => (
             <div key={letter} style={{
               background: 'white',
@@ -121,8 +121,8 @@ export default function Section4() {
           La formulation retenue souligne intentionnellement le caractère <em>multicanal</em> 
           de la stratégie : une action unique, aussi performante soit-elle, ne suffit pas 
           à construire un portefeuille clients diversifié. C'est la combinaison et 
-          l'articulation de plusieurs canaux d'acquisition,outbound, inbound, réseau, 
-          partenariats,qui permet d'atteindre une résilience commerciale durable.
+          l'articulation de plusieurs canaux d'acquisition, outbound, inbound, réseau,
+          partenariats, qui permet d'atteindre une résilience commerciale durable.
         </p>
       </div>
     </SectionWrapper>

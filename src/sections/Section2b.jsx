@@ -164,7 +164,7 @@ export default function Section2b() {
   return (
     <SectionWrapper
       id="section-2b"
-      badge="Partie I,Section 2b"
+      badge="Partie I, Section 2b"
       title="Diagnostic externe"
       subtitle="PESTEL · 5 Forces de Porter · Analyse concurrentielle"
       accent={true}
@@ -176,7 +176,7 @@ export default function Section2b() {
           fontSize: '0.75rem', fontWeight: 900,
           letterSpacing: '0.12em', textTransform: 'uppercase',
           color: '#aaa', marginBottom: '0.75rem',
-        }}>Analyse PESTEL,Marché des agences tech en France</div>
+        }}>Analyse PESTEL, Marché des agences tech en France</div>
 
         <PestelRow letter="P" label="Politique" color="#E8504A" items={[
           "Soutien public à la transformation numérique des PME (France 2030, BPI)",
@@ -184,7 +184,7 @@ export default function Section2b() {
           "Réglementation RGPD : contrainte mais aussi argument de différenciation",
         ]} />
         <PestelRow letter="E" label="Économique" color="#c0392b" items={[
-          "Budgets IT sous pression dans les PME/ETI,sensibilité prix élevée",
+          "Budgets IT sous pression dans les PME/ETI, sensibilité prix élevée",
           "Inflation des TJM des développeurs seniors français (+15%/an)",
           "Différentiel tarifaire Franco-Indien = avantage structurel durable",
           "Récession tech 2023–2024 : ralentissement recrutements internes → externalisation",
@@ -219,7 +219,7 @@ export default function Section2b() {
           françaises, la révolution de l'IA générative qui crée une demande structurelle 
           d'intégration sur mesure, et la pression sur les budgets IT qui valorise les modèles 
           hybrides à tarification compétitive. La montée du no-code ne menace pas directement 
-          HIMYT,elle déplace la demande vers des projets plus complexes, qui requièrent 
+          HIMYT, elle déplace la demande vers des projets plus complexes, qui requièrent
           précisément l'expertise que l'agence peut apporter.
         </p>
         <p>
@@ -238,12 +238,12 @@ export default function Section2b() {
           fontSize: '0.75rem', fontWeight: 900,
           letterSpacing: '0.12em', textTransform: 'uppercase',
           color: '#aaa', marginBottom: '0.75rem',
-        }}>5 Forces de Porter,Agences digitales & dev custom</div>
+        }}>5 Forces de Porter, Agences digitales & dev custom</div>
 
         <PorterForce
           title="Rivalité entre concurrents existants"
           level="high"
-          description="Le marché des agences tech est fragmenté et très concurrentiel. Les ESN établies (Bocasay, Esokia, CGI, Sopra Steria) cohabitent avec des centaines d'agences boutique. La différenciation par le prix seul ne suffit plus,la spécialisation IA d'HIMYT est un facteur de distinction majeur."
+          description="Le marché des agences tech est fragmenté et très concurrentiel. Les ESN établies (Bocasay, Esokia, CGI, Sopra Steria) cohabitent avec des centaines d'agences boutique. La différenciation par le prix seul ne suffit plus, la spécialisation IA d'HIMYT est un facteur de distinction majeur."
         />
         <PorterForce
           title="Menace de nouveaux entrants"
@@ -253,7 +253,7 @@ export default function Section2b() {
         <PorterForce
           title="Pouvoir de négociation des clients"
           level="high"
-          description="Les clients B2B ont un fort pouvoir de négociation : ils peuvent mettre en concurrence plusieurs agences, exiger des POC gratuits, négocier les TJM. La dépendance à Décathlon illustre ce déséquilibre,un client dominant peut imposer ses conditions. La diversification du portefeuille est la réponse stratégique directe."
+          description="Les clients B2B ont un fort pouvoir de négociation : ils peuvent mettre en concurrence plusieurs agences, exiger des POC gratuits, négocier les TJM. La dépendance à Décathlon illustre ce déséquilibre, un client dominant peut imposer ses conditions. La diversification du portefeuille est la réponse stratégique directe."
         />
         <PorterForce
           title="Pouvoir de négociation des fournisseurs"
@@ -263,7 +263,7 @@ export default function Section2b() {
         <PorterForce
           title="Menace des produits de substitution"
           level="medium"
-          description="Le no-code (Webflow, Bubble, Notion) et les plateformes SaaS clés en main réduisent le besoin de développement custom pour les projets simples. Mais pour les projets complexes intégrant IA, automatisation métier et sur-mesure, il n'existe pas de substitut satisfaisant,c'est précisément le créneau d'HIMYT."
+          description="Le no-code (Webflow, Bubble, Notion) et les plateformes SaaS clés en main réduisent le besoin de développement custom pour les projets simples. Mais pour les projets complexes intégrant IA, automatisation métier et sur-mesure, il n'existe pas de substitut satisfaisant, c'est précisément le créneau d'HIMYT."
         />
       </div>
 
@@ -274,7 +274,7 @@ export default function Section2b() {
           fontSize: '0.75rem', fontWeight: 900,
           letterSpacing: '0.12em', textTransform: 'uppercase',
           color: '#aaa', marginBottom: '0.75rem',
-        }}>Analyse concurrentielle,Acteurs clés</div>
+        }}>Analyse concurrentielle, Acteurs clés</div>
 
         <CompetitorCard
           name="Bocasay / Esokia"

@@ -55,16 +55,16 @@ function ComingSoon({ id, badge, title, subtitle }) {
 }
 
 export function Action2() {
-  return <ComingSoon id="action-2" badge="Partie II,Action 2" title="Newsletter B2B" subtitle="L'Observatoire de l'IA,positionnement thought leadership" />;
+  return <ComingSoon id="action-2" badge="Partie II, Action 2" title="Newsletter B2B" subtitle="L'Observatoire de l'IA, positionnement thought leadership" />;
 }
 export function Action3() {
-  return <ComingSoon id="action-3" badge="Partie II,Action 3" title="LinkedIn Outreach" subtitle="Prospection sociale ciblée DSI / DG / CTO" />;
+  return <ComingSoon id="action-3" badge="Partie II, Action 3" title="LinkedIn Outreach" subtitle="Prospection sociale ciblée DSI / DG / CTO" />;
 }
 export function Action4() {
-  return <ComingSoon id="action-4" badge="Partie II,Action 4" title="SEO & Contenu" subtitle="Construction de l'autorité digitale HIMYT" />;
+  return <ComingSoon id="action-4" badge="Partie II, Action 4" title="SEO & Contenu" subtitle="Construction de l'autorité digitale HIMYT" />;
 }
 export function Action5() {
-  return <ComingSoon id="action-5" badge="Partie II,Action 5" title="Partenariats & Apporteurs d'affaires" subtitle="Construction d'un réseau de prescripteurs qualifiés" />;
+  return <ComingSoon id="action-5" badge="Partie II, Action 5" title="Partenariats & Apporteurs d'affaires" subtitle="Construction d'un réseau de prescripteurs qualifiés" />;
 }
 export function Conclusion() {
   return <ComingSoon id="conclusion" badge="Conclusion" title="Conclusion" subtitle="Synthèse des résultats et perspectives" />;

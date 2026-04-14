@@ -63,9 +63,9 @@ export default function SectionCover({ onNavigate }) {
 
         {/* Logos */}
         <div style={{ display:'flex', alignItems:'center', gap:24 }}>
-          <img src="/logo-himyt.png" alt="HIMYT" style={{ height:52, width:'auto', display:'block' }} />
-          <div style={{ width:1, height:40, background:'#e0e0e0' }} />
-          <img src="/logo-rocketschool.svg" alt="Rocket School" style={{ height:40, width:'auto', display:'block' }} />
+          <img src="/logo-himyt.png" alt="HIMYT" style={{ height:48, width:'auto', display:'block' }} />
+          <div style={{ width:1, height:48, background:'#e0e0e0' }} />
+          <img src="/logo-rocketschool.svg" alt="Rocket School" style={{ height:48, width:'auto', display:'block' }} />
         </div>
 
         <button

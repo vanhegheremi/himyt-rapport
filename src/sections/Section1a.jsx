@@ -26,7 +26,7 @@ export default function Section1a() {
   return (
     <SectionWrapper
       id="section-1a"
-      badge="Partie I,Section 1a"
+      badge="Partie I, Section 1a"
       title="Histoire & Structure"
       subtitle="Une agence tech franco-indienne née d'une vision hybride"
     >
@@ -48,7 +48,7 @@ export default function Section1a() {
       <div className="prose-section">
         <h3>Genèse et vision fondatrice</h3>
         <p>
-          HIMYT,acronyme de <em>How I Met Your Tech</em>,est une agence de développement numérique 
+          HIMYT, acronyme de <em>How I Met Your Tech</em>, est une agence de développement numérique
           fondée par Abraham Thomas, entrepreneur franco-indien dont le parcours illustre parfaitement 
           l'ambition de l'entreprise : réunir le meilleur des deux mondes. La structure s'est construite 
           autour d'une conviction centrale, celle qu'il est possible de délivrer un niveau d'excellence 
@@ -56,7 +56,7 @@ export default function Section1a() {
           tarifaire rendue possible par l'intégration d'une équipe de développeurs indiens expérimentés.
         </p>
         <p>
-          Cette origine hybride n'est pas un simple argument commercial,elle constitue l'ADN même de 
+          Cette origine hybride n'est pas un simple argument commercial, elle constitue l'ADN même de
           l'entreprise. Le reporting s'effectue intégralement en français, les livrables respectent 
           les standards européens de qualité et de conformité, et la relation client est pilotée depuis 
           Wasquehal, dans les Hauts-de-France. HIMYT se positionne ainsi à la jonction de deux marchés 
@@ -74,8 +74,8 @@ export default function Section1a() {
           la réactivité commerciale et relationnelle.
         </p>
         <p>
-          L'équipe indienne, composée de développeurs seniors,dont Karthik, Hemanth, Amaresh et Tarun, 
-          spécialisés en intelligence artificielle et automatisation,assure l'exécution technique des 
+          L'équipe indienne, composée de développeurs seniors, dont Karthik, Hemanth, Amaresh et Tarun,
+          spécialisés en intelligence artificielle et automatisation, assure l'exécution technique des
           projets clients. Leur niveau d'expertise, notamment en développement d'agents IA et en 
           intégration de workflows d'automatisation, positionne HIMYT bien au-delà du simple prestataire 
           de développement classique. L'agence est en mesure de répondre à des problématiques complexes 
@@ -96,8 +96,8 @@ export default function Section1a() {
           La reconnaissance externe ne se limite pas aux retours clients : HIMYT a été lauréat du 
           <strong style={{ color: 'var(--coral)' }}> Prix AFM 2024</strong>, distinction qui valide la 
           crédibilité et l'impact de l'agence dans l'écosystème numérique français. La référence 
-          <strong> Décathlon MyHealth</strong>,projet santé et bien-être développé pour l'un des 
-          leaders mondiaux de la distribution sportive,illustre la capacité d'HIMYT à gérer des 
+          <strong> Décathlon MyHealth</strong>, projet santé et bien-être développé pour l'un des
+          leaders mondiaux de la distribution sportive, illustre la capacité d'HIMYT à gérer des
           projets d'envergure pour des donneurs d'ordre exigeants.
         </p>
 
@@ -105,7 +105,7 @@ export default function Section1a() {
         <p>
           Mon intégration chez HIMYT s'inscrit dans un parcours personnel atypique, qu'il convient 
           de contextualiser pour comprendre la posture que j'adopte dans ce rapport. Management 
-          social, puis restauration et voyages, puis entrepreneuriat,j'ai fondé la SARL GRMV et 
+          social, puis restauration et voyages, puis entrepreneuriat, j'ai fondé la SARL GRMV et 
           dirigé un restaurant de trente couverts avant que la crise Covid ne remette en question 
           les fondamentaux de ce projet. Le tour management international, avec notamment les 
           Spunyboys en Europe, Asie et Amériques, a suivi. C'est lors de cette période que j'ai 

@@ -4,7 +4,7 @@ export default function Section3() {
   return (
     <SectionWrapper
       id="section-3"
-      badge="Partie I,Section 3"
+      badge="Partie I, Section 3"
       title="Réflexion sur la problématique"
       subtitle="Du constat terrain à la question stratégique"
     >
@@ -17,7 +17,7 @@ export default function Section3() {
           externe attestée par le Prix AFM 2024. Pourtant, derrière cette façade solide, 
           une réalité s'impose avec une clarté déconcertante : un client unique représente 
           plus de la moitié du chiffre d'affaires total de l'agence. Cette configuration 
-          n'est pas simplement un déséquilibre commercial,c'est une vulnérabilité 
+          n'est pas simplement un déséquilibre commercial, c'est une vulnérabilité
           structurelle qui expose HIMYT à un risque de nature existentielle.
         </p>
         <p>
@@ -34,7 +34,7 @@ export default function Section3() {
 
         <h3>Pourquoi ce problème mérite une réponse stratégique maintenant</h3>
         <p>
-          La question du moment est centrale. HIMYT n'est pas en crise,l'agence 
+          La question du moment est centrale. HIMYT n'est pas en crise, l'agence
           fonctionne, Décathlon est un client actif et la relation est saine. C'est 
           précisément cette fenêtre de stabilité relative qui constitue la meilleure 
           opportunité pour agir. Attendre que la dépendance se matérialise en problème 
@@ -71,7 +71,7 @@ export default function Section3() {
           systématisée, multicanale et mesurable. Cold email automatisé via n8n et 
           Emelia, newsletter B2B positionnée sur l'IA et l'automatisation, prospection 
           LinkedIn outreach, création de contenu de thought leadership, développement 
-          de partenariats apporteurs d'affaires,chacune de ces actions répond à 
+          de partenariats apporteurs d'affaires, chacune de ces actions répond à
           une dimension différente du problème, et c'est leur combinaison qui 
           constitue la réponse stratégique.
         </p>
@@ -93,7 +93,7 @@ export default function Section3() {
           transformer HIMYT en une agence dont la croissance est portée par un 
           portefeuille clients diversifié, dont la notoriété dépasse le cercle du 
           réseau direct, et dont le pipeline commercial est un actif d'entreprise 
-          réel,et non plus une conséquence heureuse des relations personnelles 
+          réel, et non plus une conséquence heureuse des relations personnelles
           du fondateur.
         </p>
       </div>

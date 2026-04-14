@@ -73,18 +73,18 @@ export default function Section1b() {
   return (
     <SectionWrapper
       id="section-1b"
-      badge="Partie I,Section 1b"
+      badge="Partie I, Section 1b"
       title="Offres & Solutions"
-      subtitle="Trois activités distinctes,une seule dans le périmètre de ce rapport"
+      subtitle="Trois activités distinctes, une seule dans le périmètre de ce rapport"
       accent={true}
     >
       <div className="prose-section" style={{ marginBottom: '2rem' }}>
         <p>
           HIMYT structure son offre autour de trois activités distinctes, qui adressent chacune 
           un marché et une logique économique différents. Il est essentiel de préciser d'emblée 
-          que ce rapport de mission se concentre exclusivement sur <strong>HIMYT Services</strong>, 
-          l'activité de développement sur mesure B2B, qui constitue le cœur historique et 
-          commercial de l'agence. Les deux autres activités,NuSense TryOn et The Good Deals,
+          que ce rapport de mission se concentre exclusivement sur <strong>HIMYT Services</strong>,
+          l'activité de développement sur mesure B2B, qui constitue le cœur historique et
+          commercial de l'agence. Les deux autres activités, NuSense TryOn et The Good Deals,
           sont mentionnées pour donner une vue d'ensemble de l'écosystème HIMYT, mais ne font 
           pas l'objet des analyses et recommandations développées dans ce rapport.
         </p>
@@ -92,7 +92,7 @@ export default function Section1b() {
 
       <OfferCard
         num={1}
-        title="HIMYT Services,Développement custom B2B"
+        title="HIMYT Services, Développement custom B2B"
         tag="Activité cœur · Périmètre du rapport"
         isScope={true}
       >
@@ -112,8 +112,8 @@ export default function Section1b() {
           du modèle opérationnel.
         </p>
         <p>
-          La référence Décathlon MyHealth,projet développé pour le géant de la distribution 
-          sportive dans le domaine de la santé connectée,illustre la capacité d'HIMYT à 
+          La référence Décathlon MyHealth, projet développé pour le géant de la distribution
+          sportive dans le domaine de la santé connectée, illustre la capacité d'HIMYT à
           délivrer des projets complexes pour des donneurs d'ordre de premier plan. C'est cette 
           activité qui concentre aujourd'hui l'essentiel du chiffre d'affaires de l'agence, et 
           dont la dépendance excessive à un client unique constitue précisément la problématique 
@@ -123,7 +123,7 @@ export default function Section1b() {
 
       <OfferCard
         num={2}
-        title="NuSense TryOn,Essayage virtuel IA"
+        title="NuSense TryOn, Essayage virtuel IA"
         tag="Produit interne · Hors périmètre"
         tagColor="var(--sky)"
       >
@@ -144,7 +144,7 @@ export default function Section1b() {
 
       <OfferCard
         num={3}
-        title="The Good Deals,Marketplace artisans"
+        title="The Good Deals, Marketplace artisans"
         tag="Projet distinct · Hors périmètre"
         tagColor="#bbb"
       >
