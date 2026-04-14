@@ -19,8 +19,8 @@ export default function SectionRemerciements() {
           Je remercie également <strong>Théo</strong>, alternant UX/UI, pour les nombreux échanges constructifs 
           qui ont nourri ma réflexion sur le positionnement de l'agence et l'expérience client. 
           Côté équipe indienne, ma reconnaissance va à <strong>Karthik</strong>, <strong>Hemanth</strong>, 
-          <strong>Amaresh</strong> et <strong>Tarun</strong>,développeurs seniors dont l'expertise en IA et 
-          en automatisation constitue le cœur technique de l'offre HIMYT,pour leur disponibilité et leur 
+          <strong>Amaresh</strong> et <strong>Tarun</strong>, développeurs seniors dont l'expertise en IA et
+          en automatisation constitue le cœur technique de l'offre HIMYT, pour leur disponibilité et leur
           pédagogie dans la transmission de leurs savoir-faire.
         </p>
         <p>

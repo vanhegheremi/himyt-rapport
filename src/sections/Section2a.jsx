@@ -4,7 +4,7 @@ export default function Section2a() {
   return (
     <SectionWrapper
       id="section-2a"
-      badge="Partie I,Section 2a"
+      badge="Partie I, Section 2a"
       title="Diagnostic interne"
       subtitle="SWOT · Marketing Mix 4P · Stratégie d'acquisition actuelle"
     >
@@ -18,7 +18,7 @@ export default function Section2a() {
           textTransform: 'uppercase',
           color: '#aaa',
           marginBottom: '0.75rem',
-        }}>Analyse SWOT,HIMYT Services</div>
+        }}>Analyse SWOT, HIMYT Services</div>
 
         <div className="swot-grid">
           <div className="swot-cell forces">
@@ -27,7 +27,7 @@ export default function Section2a() {
               <li>Compétitivité tarifaire structurelle (−30 à −40% vs. agences FR)</li>
               <li>Équipe technique senior spécialisée IA & automatisation</li>
               <li>Référence Décathlon MyHealth (crédibilité grand compte)</li>
-              <li>Prix AFM 2024,reconnaissance externe</li>
+              <li>Prix AFM 2024, reconnaissance externe</li>
               <li>Reporting francophone + proximité client</li>
               <li>Agilité et time-to-market réduit</li>
               <li>Stack technique moderne (agents IA, n8n, cloud)</li>
@@ -74,14 +74,14 @@ export default function Section2a() {
         <p>
           La matrice SWOT d'HIMYT révèle une tension fondamentale entre la solidité de 
           son positionnement technique et la fragilité de sa structure commerciale. 
-          L'agence dispose d'actifs réels et différenciants,une équipe senior, une 
+          L'agence dispose d'actifs réels et différenciants, une équipe senior, une
           compétitivité tarifaire structurelle, une référence grand compte crédible,
           mais ces atouts restent insuffisamment valorisés sur le marché, faute d'une 
           stratégie de visibilité et d'acquisition systématisée.
         </p>
         <p>
           La dépendance à Décathlon est la faiblesse la plus critique. Elle n'est pas 
-          seulement un risque financier,une renégociation, un gel budgétaire ou une 
+          seulement un risque financier, une renégociation, un gel budgétaire ou une 
           internalisation partielle de la DSI Décathlon peut avoir un impact immédiat 
           et disproportionné sur le chiffre d'affaires global. Elle est aussi un signal 
           sur l'état du pipeline commercial : l'agence n'a pas, avant la mission, 
@@ -134,7 +134,7 @@ export default function Section2a() {
         <p>
           Ce constat d'absence est en réalité une opportunité : tout est à construire, 
           mais rien n'est à défaire. La mission de Rémi Van Heghe consiste à ériger 
-          from scratch un système d'acquisition B2B multicanal,cold email automatisé, 
+          from scratch un système d'acquisition B2B multicanal, cold email automatisé,
           prospection LinkedIn, newsletter B2B, création de contenu, partenariats,
           avec pour objectif mesurable de ramener la part de Décathlon sous le seuil 
           des 25% du chiffre d'affaires d'ici juillet 2027.
